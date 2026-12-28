@@ -1,11 +1,10 @@
-## Introduction
-Console application. 
+## About
+<p>Console application. </p>
 
-C# Lambda project.
+<p>C# Lambda project.</p>
 
-## Technical Description
-Technology stacks and approach used:
-<ul>
+<p>
+  Technology stacks and approach used:
   <ul>
     <li>.Net Frameworok 4.6</li>
     <li>Console Application</li>
@@ -13,4 +12,13 @@ Technology stacks and approach used:
     <li>lambda expressions</li>
     <li>mssql database</li>
   </ul>
-</ul>
+</p>
+
+<p>
+  How to run application:
+  <ol>
+    <li>Microsoft Visual Studio 2022 IDE.</li>
+    <li>Double click "project10_1.sln" to open project.</li>
+    <li>Select "Start" button.</li>
+  </ol>
+</p>
