@@ -1,16 +1,16 @@
 ## About
 <p>Console application. </p>
 
-<p>C# Lambda project.</p>
+<p>A C# project that works with lambda expressions.</p>
 
 <p>
   Technology stacks and approach used:
   <ul>
-    <li>.Net Frameworok 4.6</li>
-    <li>Console Application</li>
     <li>C#</li>
-    <li>lambda expressions</li>
-    <li>mssql database</li>
+    <li>Lambda Expressions</li>
+    <li>Console Application</li>
+    <li>MSSQL database</li>
+    <li>.NET Frameworok 4.6</li>
   </ul>
 </p>
 
