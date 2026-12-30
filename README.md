@@ -10,7 +10,7 @@
     <li>Lambda Expressions</li>
     <li>Console Application</li>
     <li>MSSQL database</li>
-    <li>.NET Frameworok 4.6</li>
+    <li>.NET Framework 4.6</li>
   </ul>
 </p>
 
